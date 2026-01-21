@@ -1,0 +1,16 @@
+{
+    "name": "Science eBook",
+    "short_name": "ScienceBook",
+    "description": "Interactive Science eBook",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#f9f7f1",
+    "theme_color": "#2c3e50",
+    "orientation": "portrait",
+    "icons": [{
+        "src": "./icon.png",
+        "sizes": "192x192",
+        "type": "image/png"
+    }]
+}
